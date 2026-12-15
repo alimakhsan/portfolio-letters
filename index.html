@@ -56,10 +56,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Critical: Hanken Grotesk is the default body font, so it stays on the
+<!-- Critical: Inter (self-hosted) is the default body font, so it stays on the
      render path and always renders (the page's layout shift was the letter
      entrance animation, not the font, so display:swap is CLS-safe here). -->
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/inter.css">
 <!-- Non-critical: Mono/Serif only appear after the user toggles the typeface,
      so load them off the critical path. They're never shown at first paint, so
      this does not add layout shift. -->
@@ -93,7 +94,7 @@
   }
 
   body {
-    font-family: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
     color: var(--text); min-height: 100vh;
     /* fixed sky-to-horizon gradient; the photo (scene) sits over the bottom */

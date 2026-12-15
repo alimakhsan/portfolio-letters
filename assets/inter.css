@@ -1,0 +1,21 @@
+/* Inter 4.1 variable (wght 100–900, opsz), self-hosted and subset to Latin.
+   All OpenType features are kept so the character variants below work.
+   License: assets/fonts/Inter-LICENSE.txt (SIL OFL 1.1). */
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/InterVariable-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inspicado-style Inter: compact f/t (cv12/cv13), single-storey a (cv11),
+   open digits (ss01, cv03/cv04), tailed l + serifed I for Il1 (cv05/cv08),
+   flat-top 3 (cv09), G with spur (cv10), square punctuation (ss07/ss08).
+   Only the default Sans mode gets these: JetBrains Mono and Lora have their
+   own cv/ss features that would otherwise change their glyphs too. */
+html:not([data-font="mono"]):not([data-font="serif"]) body {
+  font-feature-settings: "cv03", "cv04", "cv05", "cv06", "cv07", "cv08",
+    "cv09", "cv10", "cv11", "cv12", "cv13", "salt", "ss01", "ss02", "ss03",
+    "ss04", "ss07", "ss08";
+}
