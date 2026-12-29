@@ -206,6 +206,49 @@ html[data-theme="dark"] .sheet::before { mix-blend-mode: screen; opacity: .15; }
   text-wrap: pretty;
 }
 
+/* ---- links to try a product, under the lede ---- */
+.try-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.try-row a {
+  display: inline-flex; align-items: center; line-height: 1; min-height: 40px;
+  font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none;
+  padding: 10px 16px; border: 1px solid var(--accent); border-radius: 999px;
+  transition: background-color .15s, transform .12s ease;
+}
+.try-row a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.try-row a:active { transform: scale(.96); }
+
+/* ---- two stills of one scene, crossfaded by the page's theme ---- */
+.day-night {
+  position: relative; overflow: hidden; border-radius: 6px;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px rgba(20,18,10,.04), 0 18px 40px -26px rgba(20,18,10,.32);
+}
+.figure .day-night img { border: 0; border-radius: 0; box-shadow: none; }
+.figure .day-night .is-night { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity .9s ease; }
+html[data-theme="dark"] .day-night .is-night { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .figure .day-night .is-night { transition: none; } }
+
+/* ---- phone screens side by side; a swipeable row on narrow screens ---- */
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 30px 0 6px; }
+.shots figure { margin: 0; }
+.shots img {
+  display: block; width: 100%; height: auto; border-radius: 6px;
+  border: 1px solid var(--border);
+}
+.shots figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; line-height: 1.5; text-wrap: pretty; }
+@media (max-width: 600px) {
+  .shots {
+    --edge: clamp(26px, 6vw, 86px);
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 68%;
+    overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+    scroll-snap-type: x mandatory; scroll-padding-left: var(--edge);
+    margin-left: calc(-1 * var(--edge)); margin-right: calc(-1 * var(--edge));
+    padding: 0 var(--edge);
+  }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots figure { scroll-snap-align: start; }
+}
+
 /* ---- embedded live prototype (iframe), matches .figure treatment ---- */
 .embed-wrap {
   position: relative; width: 100%; aspect-ratio: 16 / 10;

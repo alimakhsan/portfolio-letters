@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"
+      data-scene-light="https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?auto=format&fit=crop&w=2000&q=80"
+      data-scene-dark="https://images.unsplash.com/photo-1574610758891-5b809b6e6e2e?auto=format&fit=crop&w=2000&q=80">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Quran · Case study · Ahmad Alim Akhsan</title>
+<meta name="description" content="A Qur'an reader that behaves like a real book. Designed and built solo with AI, for Android, iPhone, and the web. Now in beta.">
+<link rel="canonical" href="https://ahmadalim.com/case-studies/myquran">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmad Alim Akhsan">
+<meta property="og:title" content="My Quran · Case study">
+<meta property="og:description" content="A Qur'an reader that behaves like a real book. Designed and built solo with AI, for Android, iPhone, and the web. Now in beta.">
+<meta property="og:url" content="https://ahmadalim.com/case-studies/myquran">
+<meta property="og:image" content="https://ahmadalim.com/assets/case/myquran-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ahmadalim.com/assets/case/myquran-og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Critical: Inter (self-hosted, default body font) stays on the render path. -->
+<link rel="preload" href="/assets/fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/inter.css">
+<!-- Non-critical: Mono/Serif only appear after a typeface toggle, so load them
+     off the critical path (not shown at first paint, so no layout shift). -->
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="/assets/case.css">
+</head>
+<body>
+  <div class="page">
+    <h1 class="sr-only">My Quran case study by Ahmad Alim Akhsan.</h1>
+    <div class="scene" id="scene" aria-hidden="true"></div>
+
+    <main class="main">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Ahmad Alim Akhsan</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <a href="/case-studies">Case studies</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span class="crumb-current" aria-current="page">My Quran</span>
+      </nav>
+
+      <article class="sheet">
+        <div class="meta">
+          <span class="meta-place">2026, in beta</span>
+          <span class="meta-no">Own product</span>
+        </div>
+
+        <div class="body">
+          <div class="salutation">A Qur’an app that behaves like the book on your desk</div>
+          <p class="lede">My Quran is a reader for Android, iPhone, and the web. It opens like a printed mushaf: a cover, paper, the same pages line for line. I design and build it solo, with AI. It is in beta now, and you can try it.</p>
+
+          <div class="try-row">
+            <a href="https://myquran.my.id/beta" target="_blank" rel="noopener">Join the Android beta</a>
+            <a href="https://testflight.apple.com/join/ywRXSd41" target="_blank" rel="noopener">iPhone, on TestFlight</a>
+            <a href="https://myquran.my.id/read" target="_blank" rel="noopener">Read on the web</a>
+          </div>
+
+          <figure class="figure">
+            <div class="day-night">
+              <img src="/assets/case/myquran-day.webp" width="1600" height="900" alt="The closed book on a wooden desk, in daylight from a window or under a lamp at night">
+              <img class="is-night" src="/assets/case/myquran-night.webp" width="1600" height="900" alt="" aria-hidden="true">
+            </div>
+            <figcaption>The web reader, drawn in 3D. The desk has a day and a night. Switch this page’s theme in the footer and the lamp comes on.</figcaption>
+          </figure>
+
+          <div class="eyebrow">Where it started</div>
+          <p class="para first">In September 2026 I put a 3D Qur’an on this site as an experiment. The idea was to keep on a screen what a printed mushaf gives you: a fixed page, a place you remember, paper that turns. It outgrew the experiment, so it got its own domain, and then its own app.</p>
+
+          <blockquote class="quote"><span>The interface should disappear behind the Quran.</span></blockquote>
+
+          <p class="para">That line opens the design principles I wrote for it. Every feature has to pass it, which is why there are no ads, no streaks, and no dashboard to get past before the page.</p>
+
+          <div class="eyebrow">My role</div>
+          <p class="para first">Everything: product, interface, motion, code, and store releases. I work with Claude as my coding partner. I write the principles, the rules, and the interaction specs, then judge the result in my hand, on a real phone.</p>
+
+          <div class="shots">
+            <figure>
+              <img src="/assets/case/myquran-page.webp" width="720" height="1352" loading="lazy" alt="A full mushaf page on a phone, with page edges and the desk visible around it">
+              <figcaption>The page, with nothing on top of it.</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/case/myquran-hold.webp" width="720" height="1352" loading="lazy" alt="An ayah held and highlighted, with a menu to play, mark, write a note, or translate">
+              <figcaption>Hold an ayah and its actions appear.</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/case/myquran-player.webp" width="720" height="1352" loading="lazy" alt="The full player, with the recited words lit and the translation below">
+              <figcaption>Listen, and follow word by word.</figcaption>
+            </figure>
+          </div>
+
+          <div class="eyebrow">The calls I made</div>
+          <ul>
+            <li><b>The text comes before anything visual.</b> Arabic is only drawn in the typeface made for that text, never in a substitute. If a font can’t load, the page says so instead of showing something close. The pages are checked against quran.com before a release that touches the Arabic.</li>
+            <li><b>Only a swipe turns the page.</b> A tap shows or hides the controls, and never costs you your place. The next page comes with a swipe to the right, as in print, whatever language the app is in.</li>
+            <li><b>The book lies still, the light moves.</b> Tilt the phone and the light shifts across the cover, not the book itself. People always hold a phone at some angle, so a book that leans would nearly always look crooked. No light or shadow ever falls on the page being read.</li>
+            <li><b>Your voice stays on your phone.</b> The app can follow along as you recite and turn the page with you. The recognition, by the open project Tilawa, runs on the device, so no recording is kept or sent.</li>
+          </ul>
+
+          <figure class="figure">
+            <img src="/assets/case/myquran-covers.webp" width="1600" height="345" loading="lazy" alt="Six cover designs: blue, green, violet, red, pink, and mint">
+            <figcaption>Pick a cover, as you would in a bookshop. The covers are drawn in code.</figcaption>
+          </figure>
+
+          <div class="eyebrow">What I got wrong first</div>
+          <p class="para first">The first phone app was the website in a wrapper. I then tried a native SwiftUI version, and readers missed the book that flips. The page turn was not decoration, it was the product. So I rebuilt it once more as a single app for both phones, with the book drawn natively, and deleted the other two.</p>
+          <p class="para">AI made it cheap to build the wrong version twice. It did not tell me which version was wrong. That took putting each one in someone’s hands.</p>
+
+          <div class="eyebrow">Where it is now</div>
+          <p class="para first">In beta on Android and iPhone, and open to everyone on the web. It is too early for numbers I would stand behind, so there are none here yet. If you try it, tell me what gets between you and the page.</p>
+        </div>
+
+        <div class="glance">
+          <div class="glance-title">At a glance</div>
+          <div class="glance-grid">
+            <div><div class="glance-v">3 platforms</div><div class="glance-k">Android, iPhone, and the web</div></div>
+            <div><div class="glance-v">1 person</div><div class="glance-k">Design and code, with AI</div></div>
+            <div><div class="glance-v">19 languages</div><div class="glance-k">In the app’s interface</div></div>
+          </div>
+        </div>
+
+        <div class="contacts">
+          <div class="contacts-row">
+            <a href="/case-studies">More work</a>
+            <a href="/cv" target="_blank" rel="noopener">Resume (PDF)</a>
+          </div>
+        </div>
+
+        <div class="footer">
+          <span class="copyright">© 2026 Ahmad Alim Akhsan</span>
+          <div class="toggles">
+            <button class="font-toggle" id="font-toggle" type="button">
+              <span class="ico" id="font-icon" aria-hidden="true"></span>
+            </button>
+            <button class="theme-toggle" id="theme-toggle" type="button">
+              <span class="ico" id="theme-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <div class="backtotop-wrap">
+      <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M12 19l0 -14"/><path d="M6 11l6 -6"/><path d="M18 11l-6 -6"/>
+        </svg>
+        <span>Back to top</span>
+      </button>
+    </div>
+  </div>
+<script src="/assets/case.js"></script>
+</body>
+</html>
